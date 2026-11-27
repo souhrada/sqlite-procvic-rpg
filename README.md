@@ -22,11 +22,11 @@
 
 ## 3. Loupež (INSERT, UPDATE, DELETE)
 
-### 3.1 První krádež - ukradněte "Rusty Dagger" od Sestry Beatrice a přidejte ji do svého inventáře
+### 3.1 První krádež - ukradněte "Wooden Club" od Sestry Beatrice a přidejte ji do svého inventáře
  
 *Nápověda:*
 1. Najděte character_id Sister Beatrice 
-2. Najděte item_id Rusty Dagger's v jejím inventáři
+2. Najděte item_id Wooden Club v jejím inventáři
 3. Jestli UPDATEnete údaje nebo smažete (DELETE) a přidáte (INSERT) nový záleží na vás
 
 ### 3.2 Ukradněte si nějaké goldy od jedné z postav
