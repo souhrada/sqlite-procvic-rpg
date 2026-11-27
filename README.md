@@ -41,7 +41,7 @@
 
 *Bonus* Jde to jedním příkaze?
 
-### 3.6 Korunní loupež - ukradni "Crown of the Ancient Kings" od Goraka Skullcurshera
+### 3.6 Královská loupež - ukradni "Crown of the Ancient Kings" od Goraka Skullcurshera
 
 
 ## 4. Další bonusy
